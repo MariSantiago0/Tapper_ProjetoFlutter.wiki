@@ -1,9 +1,9 @@
 # Imagens 
 
-## Home
+## Home: Icon de Casa
 ![Home](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/home2.png?raw=true)
 
-## Sobre o Jogo
+## Sobre o Jogo: Icon de um Controle para Jogo
 ![Sobre1](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/sobre2.png?raw=true)
 
 ![Sobre2](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/sobre2.2.png?raw=true)
@@ -12,7 +12,7 @@
 
 ![Sobre4](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/sobre2.4.png?raw=true)
 
-## Imagens do Jogo
+## Imagens do Jogo: Icon de Foto
 
 ![Img1](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/img1app.png?raw=true)
 
