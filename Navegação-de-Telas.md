@@ -26,5 +26,5 @@
 
 ## Vídeo 
 
-Você pode assistir o vídeo sobre o projeto [aqui](https://youtube.com/shorts/fgKpeHhgDG8?feature=share).
+Você pode assistir o vídeo do projeto [aqui](https://youtube.com/shorts/fgKpeHhgDG8?feature=share).
 
