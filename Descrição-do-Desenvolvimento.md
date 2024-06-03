@@ -2,7 +2,7 @@
 - Figma
 - Aplicação dos Códigos
 
-### Figma  
+## Figma  
 Para o desenvolvimento do aplicativo, usamos como referência o projeto feito anteriormente pelo figma.
 
 <img src="https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/tudo%20(1).png?raw=true" alt="figma" width="400"/>
