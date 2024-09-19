@@ -14,4 +14,6 @@ Para o desenvolvimento do aplicativo, usamos como referência o design feito pel
  - [Fases](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/wiki/FasesApp)
  - [Efeitos Sonoros Principais](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/wiki/PrincipaisEfeitosSonoros)
 
+## Vídeo
+Você pode assistir o vídeo do projeto [aqui](https://youtube.com/shorts/KhxgszyuXe8?feature=share).
 
