@@ -1,28 +1,25 @@
 # Imagens 
 
-## Home: Icon de Casa
-![Home](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/home2.png?raw=true)
+## Home
+<img src="https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/home.png" >
 
-## Sobre o Jogo: Icon de um Controle para Jogo
-![Sobre1](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/sobre2.png?raw=true)
+## Visão Geral
+<img src="https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/sobre1.png">
+<img src="https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/sobre2.png">
+<img src="https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/gameplay.png">
 
-![Sobre2](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/sobre2.2.png?raw=true)
 
-![Sobre3](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/sobre2.3.png?raw=true)
 
-![Sobre4](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/sobre2.4.png?raw=true)
+## Fases
+<img src="https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/faseImg1.png">
+<img src="https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/faseImg2.png">
+<img src="https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/faseImg3.png">
+<img src="https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/faseImg4.png">
+<img src="https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/faseImg5.png">
+<img src="https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/faseImg6.png">
 
-## Imagens do Jogo: Icon de Foto
-
-![Img1](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/img1app.png?raw=true)
-
-![Img2](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/imgs2.png?raw=true)
-
-![img3](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/imgs3.png?raw=true)
-
-![imgs4](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/imgs4.png?raw=true)
-
-![imgs5](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/img5.png?raw=true)
+## Efeitos Sonoros Principais
+<img src="https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/efeitosSonoros.png">
 
 ## Vídeo 
 
