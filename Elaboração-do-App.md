@@ -5,6 +5,8 @@
 ## Figma  
 Para o desenvolvimento do aplicativo, usamos como referência o design feito pelo figma.
 
+<img src="https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/figma.png" width="500"/>
+
 
 ## Wiki da Elaboração Técnica das Telas
  - [Home](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/wiki/HomeApp)
