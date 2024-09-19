@@ -10,7 +10,7 @@ Este código define a estrutura e a interface de uma página que apresenta difer
 <img src="https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/faseImg6.png"/>
 
 
-## Classes Principais
+## Classe Principal
 
 ### `classeFases`
 - **Atributos**:
