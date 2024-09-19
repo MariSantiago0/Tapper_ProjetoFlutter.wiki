@@ -8,7 +8,7 @@ Para o desenvolvimento do aplicativo, usamos como referência o design feito pel
 
 ## Wiki da Elaboração Técnica das Telas
  - [Home](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/wiki/HomeApp)
- - [Visão Geral]()
+ - [Visão Geral](https://github.com/MariSantiago0/Tapper_ProjetoFlutter/wiki/Vis%C3%A3oGeralApp)
  - [Fases]()
  - [Efeitos Sonoros Principais]()
 
