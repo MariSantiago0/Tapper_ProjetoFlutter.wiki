@@ -1,4 +1,4 @@
-# Sobre a Tela Visão Geral
+# Tela Visão Geral
 
 Este projeto é um jogo em Flutter, onde o jogador assume o papel de um bartender que deve servir seus clientes enquanto evita que copos sejam devolvidos.
 
