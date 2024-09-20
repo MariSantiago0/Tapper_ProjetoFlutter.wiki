@@ -17,3 +17,6 @@ Para o desenvolvimento do aplicativo, usamos como referência o design feito pel
 ## Vídeo
 Você pode assistir o vídeo do projeto [aqui](https://youtube.com/shorts/KhxgszyuXe8?feature=share).
 
+## QRCODE
+<img src="https://github.com/MariSantiago0/Tapper_ProjetoFlutter/blob/main/imgsreadme/qrCodeTapper.png">
+
